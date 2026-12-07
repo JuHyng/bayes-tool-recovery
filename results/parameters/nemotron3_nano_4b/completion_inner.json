@@ -1,0 +1,79 @@
+{
+ "counts": {
+  "P": {
+   "alternative": 49,
+   "n": 241,
+   "retry": 38
+  },
+  "P/0": {
+   "alternative": 30,
+   "n": 108,
+   "retry": 27
+  },
+  "P/0/1": {
+   "alternative": 0,
+   "n": 1,
+   "retry": 0
+  },
+  "P/0/2": {
+   "alternative": 1,
+   "n": 13,
+   "retry": 1
+  },
+  "P/0/3": {
+   "alternative": 29,
+   "n": 94,
+   "retry": 26
+  },
+  "P/1": {
+   "alternative": 19,
+   "n": 133,
+   "retry": 11
+  },
+  "P/1/2": {
+   "alternative": 0,
+   "n": 18,
+   "retry": 0
+  },
+  "P/1/3": {
+   "alternative": 19,
+   "n": 115,
+   "retry": 11
+  },
+  "T": {
+   "alternative": 53,
+   "n": 239,
+   "retry": 93
+  },
+  "T/0": {
+   "alternative": 31,
+   "n": 108,
+   "retry": 36
+  },
+  "T/0/2": {
+   "alternative": 1,
+   "n": 14,
+   "retry": 1
+  },
+  "T/0/3": {
+   "alternative": 30,
+   "n": 94,
+   "retry": 35
+  },
+  "T/1": {
+   "alternative": 22,
+   "n": 131,
+   "retry": 57
+  },
+  "T/1/2": {
+   "alternative": 0,
+   "n": 17,
+   "retry": 3
+  },
+  "T/1/3": {
+   "alternative": 22,
+   "n": 114,
+   "retry": 54
+  }
+ }
+}

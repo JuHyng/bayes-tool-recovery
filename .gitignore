@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv*/
+
+# Downloaded third-party data and code (see scripts/prepare_data.py)
+data/raw/
+data/tasks/
+third_party/
+
+# Model weights and inference caches
+models/
+runs/
+*.log

@@ -1,0 +1,94 @@
+{
+ "counts": {
+  "P": {
+   "alternative": 200,
+   "n": 558,
+   "retry": 58
+  },
+  "P/0": {
+   "alternative": 62,
+   "n": 182,
+   "retry": 58
+  },
+  "P/0/1": {
+   "alternative": 0,
+   "n": 2,
+   "retry": 0
+  },
+  "P/0/2": {
+   "alternative": 8,
+   "n": 23,
+   "retry": 8
+  },
+  "P/0/3": {
+   "alternative": 54,
+   "n": 157,
+   "retry": 50
+  },
+  "P/1": {
+   "alternative": 138,
+   "n": 376,
+   "retry": 0
+  },
+  "P/1/1": {
+   "alternative": 2,
+   "n": 4,
+   "retry": 0
+  },
+  "P/1/2": {
+   "alternative": 20,
+   "n": 55,
+   "retry": 0
+  },
+  "P/1/3": {
+   "alternative": 116,
+   "n": 317,
+   "retry": 0
+  },
+  "T": {
+   "alternative": 172,
+   "n": 410,
+   "retry": 213
+  },
+  "T/0": {
+   "alternative": 63,
+   "n": 172,
+   "retry": 66
+  },
+  "T/0/1": {
+   "alternative": 0,
+   "n": 3,
+   "retry": 0
+  },
+  "T/0/2": {
+   "alternative": 6,
+   "n": 20,
+   "retry": 7
+  },
+  "T/0/3": {
+   "alternative": 57,
+   "n": 149,
+   "retry": 59
+  },
+  "T/1": {
+   "alternative": 109,
+   "n": 238,
+   "retry": 147
+  },
+  "T/1/1": {
+   "alternative": 1,
+   "n": 2,
+   "retry": 1
+  },
+  "T/1/2": {
+   "alternative": 11,
+   "n": 27,
+   "retry": 17
+  },
+  "T/1/3": {
+   "alternative": 97,
+   "n": 209,
+   "retry": 129
+  }
+ }
+}

@@ -1,0 +1,48 @@
+# Experiment settings used in the paper (Sect. 5 "Experimental Setup").
+tool_budget: 20                 # maximum tool calls per episode
+context_length: 8192
+
+# vLLM 0.34.0 server arguments shared by all models (model-specific ones are in configs/models/*.yaml)
+serve_args:
+  - --dtype
+  - bfloat16
+  - --max-model-len
+  - "8192"
+  - --gpu-memory-utilization
+  - "0.91"
+  - --max-num-seqs
+  - "16"
+  - --max-num-batched-tokens
+  - "4096"
+  - --enforce-eager
+  - --enable-prefix-caching
+  - --enable-auto-tool-choice
+generation:
+  temperature: 0
+  seed: 2026
+  action_tokens:                # output cap for tool-calling requests (actions and alternative proposals)
+    development: 220
+    evaluation: 512
+  route_tokens: 160             # alternative-route request of the fixed-retry / BTM baselines
+  reflection_tokens: 96         # self-reflection baseline
+
+fault_environment:
+  recovery_probability_by_group: [0.3, 0.7]   # q_g of a transient fault, tool group g = hash(tool name) % 2
+  timeout_probability: {T: 0.65, P: 0.35}     # P(error = "Timeout" | z); otherwise "Service unavailable"
+  development_conditions: [S0, S1]            # one transient (S0) and one persistent (S1) fault draw
+  test_conditions: [S0, S1, S2, S3]           # S0, S2 transient; S1, S3 persistent
+
+hyperparameters:                # defaults fixed before the experiments (Table 4)
+  completion_smoothing: 16      # lambda, hierarchical smoothing of completion rates (Eq. 6)
+  recovery_smoothing: 6         # kappa, shrinkage of tool-group recovery rates (Eq. 3)
+  history_length: null          # H, number of errors used by the belief (null = full history)
+
+# Seeds ("salts") of the fault random numbers; changing them changes every fault draw.
+salts:
+  development: pooled-development
+  validation: pooled-validation
+  probes: pooled-probe/fit/{repeat}
+  inner_collection: bayes-upgrade-inner
+  final_collection: bayes-upgrade-development
+  evaluation: extension-261-v1
+probe_repeats: 4
